@@ -1,5 +1,3 @@
-# Lab-7-Web-App-Hacking
-Lab 7 - Web App Hacking: File Path Traversal &amp; OS Command Injection labs using Burp Suite | PortSwigger Web Security Academy
 # Lab 7 - Introduction to Web App Hacking (Part 1)
 
 ## Overview
